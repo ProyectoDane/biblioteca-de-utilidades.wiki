@@ -19,4 +19,4 @@ Entre estas funcionalidades se encuentran:
 * [Categorización de items](./Listas)
 
 ## Documentación API
-Link a la [documentación de la API](https://vjgonzalez.github.io/utilidades-dane/apidocs).
+Link a la [documentación de la API](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/).
