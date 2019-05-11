@@ -41,6 +41,6 @@ public class CalendarioEventosActivity extends Activity implements CalendarioVie
 
 Con la configuración por defecto, el calendario se ve de la siguiente manera:
 
-[[https://github.com/vjgonzalez/utilidades-dane/blob/master/source/utilidadesdane/wiki-resources/CalendarioView.png|alt=calendarioview]]
+[[https://github.com/proyectodane/biblioteca-de-utilidades/blob/master/source/utilidadesdane/wiki-resources/CalendarioView.png|alt=calendarioview]]
 
 Los colores se pueden modificar a través de diferentes métodos que proporciona la clase [CalendarioView](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/calendario/CalendarioView.html)
