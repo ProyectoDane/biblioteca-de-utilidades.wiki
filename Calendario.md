@@ -19,7 +19,7 @@ La clase  es la vista del calendario. Para utilizarla se debe agregar al layout 
 ```
 
 Dado que el calendario se utiliza para mostrar información asociada a una fecha, se debe indicar cuál es la clase que contiene esa información (la cual debe heredar de [ObjetoCalendarizado](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/ar/uba/fi/utilidadesdane/calendario/ObjetoCalendarizado.html)) a través del método [setClaseObjetoCalendarizado](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/ar/uba/fi/utilidadesdane/calendario/CalendarioView.html#setClaseObjetoCalendarizado-java.lang.Class-)
-De manera opcional, se puede indicar la acción a ejecutar al seleccionar una fecha a través del método [setOnSeleccionFechaListener](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/ar/uba/fi/utilidadesdane/calendario/CalendarioView.html#setOnSeleccionFechaListener-ar.uba.fi.utilidadesdane.calendario.CalendarioView.OnSeleccionFechaListener-)
+De manera opcional, se puede indicar la acción a ejecutar al seleccionar una fecha a través del método [setOnSeleccionFechaListener](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/ar/uba/fi/utilidadesdane/calendario/CalendarioView.html#setOnSeleccionFechaListener-ar.uba.fi.utilidadesdane.calendario.OnSeleccionFechaListener-)
 
 ## Ejemplo de uso
 
