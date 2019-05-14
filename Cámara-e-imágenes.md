@@ -1,5 +1,5 @@
 # Información general
-El módulo cámara e imágenes permite tomar fotos y seleccionar imágenes de la galería para utilizar en la aplicación, incluyendo la opción de _cropear_ la imagen original.
+El módulo cámara e imágenes permite tomar fotos y seleccionar imágenes de la galería para utilizar en la aplicación, incluyendo la opción de recortar la imagen original.
 
 Las clases principales son [TomarFotoActivity](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/imagenes/TomarFotoActivity.html) y [SeleccionarFotoActivity](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/imagenes/SeleccionarFotoActivity.html).
 
