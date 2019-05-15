@@ -1,4 +1,4 @@
-El módulo permite programar notificaciones locales configurándolas con una fecha o a partir de un [ObjetoCalendarizado](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/calendario/ObjetoCalendarizado.html) (ver módulo [calendario](./Calendario)).
+El módulo permite programar notificaciones locales, permitiendo configurarlas con una fecha o a partir de un [ObjetoCalendarizado](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/calendario/ObjetoCalendarizado.html) (ver módulo [calendario](./Calendario)).
 
 La clase principal es [AdministradorNotificaciones](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/notificaciones/AdministradorNotificaciones.html).
 
