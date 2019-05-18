@@ -1,6 +1,6 @@
 # Información general
 
-El módulo audio permite musicalizar la aplicación.
+El módulo audio permite musicalizar la aplicación o reproducir grabaciones, por ejemplo como relato de lo que se lee en la pantalla para facilitar el uso a gente con dificultades para leer.
 
 Las clases principales son [MusicaFondo](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/index.html?ar/uba/fi/utilidadesdane/audio/MusicaFondo.html) y [BotonConSonido](https://proyectodane.github.io/biblioteca-de-utilidades/apidocs/ar/uba/fi/utilidadesdane/audio/BotonConSonido.html).
 
